@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safety Harbor Resort & Spa - Historic Wellness Sanctuary, Tampa Bay</title>
+    <meta name="description" content="Discover timeless renewal at Florida's oldest spa: mineral springs, bayfront rituals, and holistic journeys. Book your coastal harmony today.">
+    <style>
+        body { font-family: 'Georgia', serif; margin: 0; padding: 0; background-color: #fffaf5; color: #333; line-height: 1.6; }
+        header { background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3'); background-size: cover; height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white; }
+        h1, h2 { font-family: 'Arial', sans-serif; font-weight: 300; }
+        h1 { font-size: 3em; margin: 0; }
+        section { padding: 60px 20px; max-width: 1200px; margin: 0 auto; }
+        .cta { background-color: #f8f5f2; padding: 40px; margin: 20px 0; border-radius: 8px; text-align: center; }
+        .cta button { background-color: #d4a574; color: white; border: none; padding: 15px 30px; font-size: 16px; border-radius: 5px; cursor: pointer; transition: background 0.3s; }
+        .cta button:hover { background-color: #b58968; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #e0d7c3; }
+        th { background-color: #f8f5f2; font-weight: 400; }
+        .quote { background-color: #f0e8d9; padding: 30px; margin: 30px 0; border-left: 5px solid #d4a574; font-style: italic; }
+        footer { background-color: #2c1810; color: white; text-align: center; padding: 20px; }
+        img, video { max-width: 100%; height: auto; border-radius: 8px; margin: 20px 0; }
+        @media (max-width: 768px) { h1 { font-size: 2em; } section { padding: 40px 10px; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <h1>Safety Harbor Resort & Spa</h1>
+            <p>Timeless Wellness Sanctuary Overlooking Tampa Bay</p>
+        </div>
+    </header>
+    
+    <section class="cta">
+        <h2>Awaken to Your Coastal Ritual</h2>
+        <p>Embrace personalized journeys drawn from our legendary mineral springs.</p>
+        <button onclick="alert('Booking modal opens here - Integrate with reservation system.')">Reserve Your Escape</button>
+    </section>
+    
+    <section>
+        <h2>Integrated Renewal, Rooted in Historic Springs</h2>
+        <p>At Safety Harbor Resort & Spa, wellness is an ancient legacy reborn... [Full prose as above]</p>
+        <!-- Insert images: e.g., <img src="https://www.safetyharborspa.com/path/to/bay-view.jpg" alt="Tampa Bay Panorama"> -->
+    </section>
+    
+    <section>
+        <h2>Our Storied Facilities</h2>
+        <table>
+            <!-- Table content as above -->
+        </table>
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3" alt="Mineral Springs Pool">
+    </section>
+    
+    <!-- Additional sections with placeholders for treatments, images, videos -->
+    <section>
+        <h2>Signature Spa Journeys</h2>
+        <!-- List as above -->
+        <video controls poster="https://via.placeholder.com/800x450?text=Springs+Soak">
+            <source src="https://www.safetyharborspa.com/path/to/video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+    
+    <!-- Continue with remaining sections... -->
+    
+    <section class="quote">
+        <p>"Safety Harbor is no mere retreat..."</p>
+    </section>
+    
+    <footer>
+        <p>Safety Harbor Resort & Spa: Where ancient springs kiss the eternal bay. <a href="mailto:concierge@safetyharborspa.com">Contact Us</a></p>
+    </footer>
+    
+    <script>
+        // Simple JS for smooth scroll and modals
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
